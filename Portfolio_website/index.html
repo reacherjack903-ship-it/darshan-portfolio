@@ -1,0 +1,369 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Darshan Developer Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+}
+
+body{
+background-color:rgb(6,14,120);
+color:white;
+font-family:"Poppins",sans-serif;
+}
+
+nav{
+display:flex;
+justify-content:space-around;
+align-items:center;
+height:80px;
+background-color:rgb(6,15,133);
+}
+
+nav ul{
+display:flex;
+}
+
+nav ul li{
+list-style:none;
+margin:0 23px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+}
+
+nav ul li a:hover{
+color:rgb(128,128,199);
+}
+
+.left{
+font-size:1.5rem;
+}
+
+main hr{
+border:0;
+height:1.5px;
+background-color:rgb(6 90 120 / 92%);
+margin:40px 80px;
+}
+
+.firstSection{
+display:flex;
+justify-content:space-around;
+align-items:center;
+margin:80px 0;
+}
+
+.firstSection > div{
+width:30%;
+}
+
+.leftSection{
+font-size:3rem;
+}
+
+.purple{
+color:blueviolet;
+}
+
+#element{
+color:blueviolet;
+}
+
+.rightSection img{
+width:80%;
+}
+
+.buttons{
+margin-top:25px;
+}
+
+.btn{
+background:#151fa5;
+color:white;
+border:2px solid white;
+border-radius:18px;
+font-size:15px;
+cursor:pointer;
+padding:10px 18px;
+margin:8px;
+}
+
+.btn:hover{
+background:#2a35d6;
+}
+
+.secondSection{
+max-width:80vw;
+margin:auto;
+min-height:80vh;
+}
+
+.text-gray{
+color:gray;
+}
+
+.secondSection h1{
+font-size:1.8rem;
+}
+
+.secondSection .box{
+background-color:white;
+width:76vw;
+height:2px;
+margin:56px 0;
+display:flex;
+}
+
+.secondSection .vertical{
+height:93px;
+width:1px;
+background-color:white;
+margin:0 140px;
+}
+
+.image-top{
+width:23px;
+position:relative;
+top:-39px;
+left:5px;
+}
+
+.vertical-title{
+position:relative;
+top:73px;
+width:150px;
+font-size:14px;
+}
+
+.vertical-desc{
+position:relative;
+top:87px;
+color:gray;
+width:150px;
+font-size:13px;
+}
+
+footer{
+background-color:#221a82;
+margin-top:80px;
+}
+
+.footer{
+display:flex;
+padding:23px 122px;
+justify-content:space-evenly;
+}
+
+.footer ul{
+list-style:none;
+}
+
+.footer>div{
+width:223px;
+}
+
+.footer-rights{
+text-align:center;
+color:gray;
+padding:12px 0;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<div class="left">Darshan's Portfolio</div>
+
+<div class="right">
+<ul>
+<li><a href="/">Home</a></li>
+<li><a href="/">About</a></li>
+<li><a href="/">Services</a></li>
+<li><a href="/">Projects</a></li>
+<li><a href="/">Contact</a></li>
+</ul>
+</div>
+
+</nav>
+
+</header>
+
+<main>
+
+<section class="firstSection">
+
+<div class="leftSection">
+
+Hi, my name is <span class="purple">Darshan</span>
+
+<div>I am a passionate</div>
+
+<span id="element"></span>
+
+</div>
+
+<div class="rightSection">
+
+<img src="developer.png" alt="developer">
+
+<div class="buttons">
+
+<button class="btn">Download Resume</button>
+<button class="btn">Visit Github</button>
+
+</div>
+
+</div>
+
+</section>
+
+<hr>
+
+<section class="secondSection">
+
+<span class="text-gray">What I have done so far</span>
+
+<h1>Work Experience</h1>
+
+<div class="box">
+
+<div class="vertical">
+
+<img class="image-top" src="Dev.png">
+
+<div class="vertical-title">
+Front-End Developer (2023 - Present)
+</div>
+
+<div class="vertical-desc">
+Developing responsive websites using HTML, CSS, and JavaScript. Creating modern UI layouts and improving website performance.
+</div>
+
+</div>
+
+<div class="vertical">
+
+<img class="image-top" src="facebook.png">
+
+<div class="vertical-title">
+Node.js Developer (2022 - 2023)
+</div>
+
+<div class="vertical-desc">
+Worked on backend applications using Node.js and Express. Built REST APIs and integrated databases.
+</div>
+
+</div>
+
+<div class="vertical">
+
+<img class="image-top" src="google.png">
+
+<div class="vertical-title">
+Web Designer (2021 - 2022)
+</div>
+
+<div class="vertical-desc">
+Designed modern responsive layouts using CSS Flexbox and Grid. Focused on UI/UX design and mobile-friendly interfaces.
+</div>
+
+</div>
+
+<div class="vertical">
+
+<img class="image-top" src="instagram.png">
+
+<div class="vertical-title">
+Freelance Web Developer (2020 - 2021)
+</div>
+
+<div class="vertical-desc">
+Created portfolio and business websites for clients. Improved SEO structure and optimized page loading speed.
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+<footer>
+
+<div class="footer">
+
+<div class="footer-first">
+<h3>Darshan's Developer Portfolio</h3>
+</div>
+
+<div class="footer-second">
+<ul>
+<li>Home</li>
+<li>About Me</li>
+<li>Projects</li>
+<li>Contact</li>
+</ul>
+</div>
+
+<div class="footer-third">
+<ul>
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+<li>Node.js</li>
+</ul>
+</div>
+
+<div class="footer-fourth">
+<ul>
+<li>GitHub</li>
+<li>LinkedIn</li>
+<li>Email</li>
+<li>Resume</li>
+</ul>
+</div>
+
+</div>
+
+<div class="footer-rights">
+Copyright © DarshanPortfolio.com | All rights reserved
+</div>
+
+</footer>
+
+<script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+
+<script>
+
+var typed = new Typed('#element', {
+strings:['Web Developer','Graphic Designer','Web Designer','Video Editor'],
+typeSpeed:50,
+});
+
+</script>
+
+</body>
+</html>
+
